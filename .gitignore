@@ -1,0 +1,17 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Builds/
+/obj/
+/MemoryCaptures/
+.gradle/
+.kotlin/
+build/
+local.properties
+*.keystore
+*.jks
+*.csproj
+*.sln
+.vs/
+*.log
