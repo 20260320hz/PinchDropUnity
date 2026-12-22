@@ -1,0 +1,104 @@
+[
+  {
+    "id": "00-autumn",
+    "title": "北京 · 银杏",
+    "photo": "Phone.jpg",
+    "model": "Autumn.sog",
+    "propTitle": "银杏落叶",
+    "sourcePhoto": "IMG_0394 2.HEIC",
+    "titleEN": "Beijing · Ginkgo",
+    "propTitleEN": "Fallen ginkgo leaves"
+  },
+  {
+    "id": "02-waterfall",
+    "title": "塞里雅兰瀑布",
+    "photo": "Gallery/02-waterfall/Photo.jpg",
+    "model": "Gallery/02-waterfall/World.splat",
+    "prop": "Gallery/02-waterfall/Prop.splat",
+    "propTitle": "瀑脚湿岩",
+    "sourcePhoto": "48f787175g28ea95a78fad7361a4cc75 2.JPG",
+    "titleEN": "Seljalandsfoss",
+    "propTitleEN": "Wet rocks"
+  },
+  {
+    "id": "10-snow",
+    "title": "伊尔库茨克 · 粉色雪夜",
+    "photo": "Gallery/10-snow/Photo.jpg",
+    "model": "Gallery/10-snow/World.splat",
+    "prop": "Gallery/10-snow/Prop.splat",
+    "propTitle": "雪夜街边小物（配本地小熊）",
+    "sourcePhoto": "PANA5584.JPG",
+    "titleEN": "Irkutsk · Pink Snow at Night",
+    "propTitleEN": "Bear in the snow"
+  },
+  {
+    "id": "11-lake",
+    "title": "伊尔库茨克 · 湖畔",
+    "photo": "Gallery/11-lake/Photo.jpg",
+    "model": "Gallery/11-lake/World.splat",
+    "prop": "Gallery/11-lake/Prop.splat",
+    "propTitle": "灰岩",
+    "sourcePhoto": "PANA5893.JPG",
+    "titleEN": "Irkutsk · Snow by the Lake",
+    "propTitleEN": "Grey rock"
+  },
+  {
+    "id": "01-deadvlei",
+    "title": "纳米比亚 · 死谷枯树",
+    "titleEN": "Deadvlei, Namibia",
+    "photo": "Gallery/scene-01-deadvlei/Photo.jpg",
+    "model": "Gallery/scene-01-deadvlei/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "01-deadvlei.jpg",
+    "pointBudget": 1179648
+  },
+  {
+    "id": "05-reine",
+    "title": "挪威 · 雷讷极光",
+    "titleEN": "Northern Lights over Reine, Norway",
+    "photo": "Gallery/scene-05-reine/Photo.jpg",
+    "model": "Gallery/scene-05-reine/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "05-reine.jpg",
+    "pointBudget": 1179648
+  },
+  {
+    "id": "06-paine",
+    "title": "智利 · 百内角峰",
+    "titleEN": "Cuernos del Paine, Chile",
+    "photo": "Gallery/scene-06-paine/Photo.jpg",
+    "model": "Gallery/scene-06-paine/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "06-paine.jpg",
+    "pointBudget": 1179648
+  },
+  {
+    "id": "07-dolomites-no-hiker",
+    "title": "意大利 · 拉瓦雷多三峰",
+    "titleEN": "Tre Cime di Lavaredo, Italy",
+    "photo": "Gallery/scene-07-dolomites-no-hiker/Photo.png",
+    "model": "Gallery/scene-07-dolomites-no-hiker/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "07-dolomites-no-hiker.png",
+    "pointBudget": 1179648
+  },
+  {
+    "id": "08-cappadocia",
+    "title": "土耳其 · 卡帕多奇亚热气球",
+    "titleEN": "Balloons over Cappadocia, Türkiye",
+    "photo": "Gallery/scene-08-cappadocia/Photo.jpg",
+    "model": "Gallery/scene-08-cappadocia/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "08-cappadocia.jpg",
+    "pointBudget": 1179648
+  },
+  {
+    "id": "christmas-room",
+    "title": "圣诞客厅",
+    "titleEN": "Christmas Room",
+    "photo": "Gallery/scene-christmas-room/Photo.png",
+    "model": "Gallery/scene-christmas-room/World.ply",
+    "propTitle": "",
+    "sourcePhoto": "christmas-room-ceiling.png"
+  }
+]
